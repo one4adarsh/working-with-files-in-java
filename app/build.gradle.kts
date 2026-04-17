@@ -16,6 +16,14 @@ repositories {
 }
 
 dependencies {
+    // lombok
+    compileOnly("org.projectlombok:lombok:1.18.28")
+    annotationProcessor("org.projectlombok:lombok:1.18.34")
+
+    // Jackson Library
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.17.0")
+    implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-csv:2.17.0")
+
     // Use JUnit test framework.
     testImplementation(libs.junit)
 

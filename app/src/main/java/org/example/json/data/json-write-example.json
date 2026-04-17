@@ -1,0 +1,14 @@
+{
+  "eventName" : "Science Fair",
+  "eventDate" : "2023-05-25",
+  "eventParticipants" : [ {
+    "participantName" : "Alex",
+    "participantProject" : "Volcano Model"
+  }, {
+    "participantName" : "Jordan",
+    "participantProject" : "Robotics"
+  }, {
+    "participantName" : "Taylor",
+    "participantProject" : "Solar System"
+  } ]
+}

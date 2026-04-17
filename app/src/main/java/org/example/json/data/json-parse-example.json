@@ -1,0 +1,17 @@
+{
+  "company": "Tech Innovations Inc.",
+  "headquarters": {
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  "departments": [
+    {
+      "name": "Research and Development",
+      "head": "Alice Johnson",
+      "employees": [
+        {"name": "John Doe", "position": "Engineer", "experience": 5},
+        {"name": "Bob Peter", "position": "Accountant", "experience": 11}
+      ]
+    }
+  ]
+}
